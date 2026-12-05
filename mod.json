@@ -1,0 +1,45 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "2.2081"
+	},
+	"id": "blueeatswaffles.sketch",
+	"name": "sketch",
+	"version": "v1.501.0",
+	"developer": "BlueEatsWaffles",
+	"description": "A hand-drawn notebook mod menu: Pathfinder bot, macro & replay bot, speedhack, video renderer, hitboxes, hit borders, 30 themes and more.",
+	"settings": {
+		"menu-key": {
+			"type": "string",
+			"name": "Menu key",
+			"description": "The key that opens and closes sketch. Inside the menu (Extra tab) you can pick any key you want.",
+			"default": "Tab",
+			"one-of": [
+				"Tab",
+				"`",
+				"Insert",
+				"Home",
+				"End",
+				"Delete",
+				"PgUp",
+				"PgDn",
+				"F1",
+				"F2",
+				"F3",
+				"F4",
+				"F5",
+				"F6",
+				"F7",
+				"F8",
+				"F9",
+				"F10",
+				"F11",
+				"F12",
+				"B",
+				"M",
+				"Q",
+				"Y"
+			]
+		}
+	}
+}
